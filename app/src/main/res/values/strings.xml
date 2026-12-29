@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">TaskLock</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Today</string>
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_insights">Progress</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Accessibility / Notification / Widget -->
+    <string name="accessibility_service_label">TaskLock App Blocker</string>
+    <string name="accessibility_service_description">Keeps selected or all apps paused until your daily healthy tasks are completed and enforces your daily screen-time allowance. TaskLock never reads screen text or collects personal data.</string>
+    <string name="notification_channel_reminders">Daily Reminders</string>
+    <string name="notification_channel_reminders_desc">Gentle nudges when today’s healthy tasks are still incomplete or screen time is running low.</string>
+    <string name="widget_description">Shows your TaskLock streak, remaining screen time, and daily task progress.</string>
+    <string name="widget_status_locked">Locked</string>
+    <string name="widget_status_unlocked">Unlocked</string>
+    <string name="widget_tap_to_open">Tap to open TaskLock</string>
+</resources>

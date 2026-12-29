@@ -1,0 +1,6 @@
+{
+  "name": "TaskLock",
+  "description": "A minimalist Android app that locks apps until daily healthy tasks are completed, with a strict 45-minute screen-time limit, streaks, and temporary monthly bonus minutes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
